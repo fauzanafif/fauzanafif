@@ -191,32 +191,6 @@
 
 ---
 
-<!-- CONTRIBUTION ACTIVITY -->
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fauzanafif&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true"
-    alt="Fauzan GitHub Contribution Activity"
-    width="100%"
-  />
-</p>
-
----
-
-<!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 MY CONTRIBUTION SNAKE</h2>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/fauzanafif/fauzanafif/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake Animation"
-    width="100%"
-  />
-</p>
-
----
-
 <!-- QUOTE -->
 <h2 align="center">💭 DEVELOPER MINDSET</h2>
 
